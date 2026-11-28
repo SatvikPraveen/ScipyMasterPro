@@ -264,8 +264,10 @@ update-deps:  ## Update all dependencies
 	@echo "\nTo update all packages, run: pip install --upgrade -r requirements.txt"
 
 freeze-deps:  ## Re-resolve requirements_dev.txt (the lock used by Docker) from pyproject.toml
+	@# 3.11.5, not 3.11: soupsieve>=4.0 (fixes GHSA DoS alerts) requires Python>=3.11.5,
+	@# and resolving for 3.11.0 would fall back to a vulnerable soupsieve 2.x.
 	uv pip compile requirements.txt pyproject.toml --extra dev --extra docs --extra notebook \
-	    -c requirements_constraints.txt --python-version 3.11 --python-platform linux -o requirements_dev.txt \
+	    -c requirements_constraints.txt --python-version 3.11.5 --python-platform linux -o requirements_dev.txt \
 	    --no-header --annotation-style line --custom-compile-command "make freeze-deps"
 	@echo "✓ requirements_dev.txt updated"
 
