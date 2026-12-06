@@ -143,7 +143,7 @@ pytest==9.2.0             # via nbmake, pytest-cov, pytest-xdist, scipymasterpro
 pytest-cov==7.1.0         # via scipymasterpro (pyproject.toml)
 pytest-xdist==3.8.0       # via scipymasterpro (pyproject.toml)
 python-dateutil==2.9.0.post0  # via arrow, ghp-import, jupyter-client, matplotlib, pandas
-python-discovery==1.9.7   # via virtualenv
+python-discovery==1.9.9   # via virtualenv
 python-json-logger==3.3.0  # via jupyter-events
 python-multipart==0.0.33  # via streamlit
 pytokens==0.4.1           # via black
