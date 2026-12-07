@@ -71,7 +71,7 @@ jsonschema-specifications==2025.4.1  # via jsonschema
 jupyter-builder==1.2.3    # via jupyterlab
 jupyter-client==8.6.3     # via ipykernel, jupyter-server, nbclient
 jupyter-core==5.8.1       # via ipykernel, jupyter-builder, jupyter-client, jupyter-server, jupyterlab, nbclient, nbconvert, nbformat
-jupyter-events==0.12.0    # via jupyter-server
+jupyter-events==0.12.1    # via jupyter-server
 jupyter-lsp==2.2.6        # via jupyterlab
 jupyter-server==2.21.1    # via jupyter-lsp, jupyterlab, jupyterlab-server, notebook-shim
 jupyter-server-terminals==0.5.4  # via jupyter-server
