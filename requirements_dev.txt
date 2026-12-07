@@ -69,7 +69,7 @@ jsonpointer==3.0.0        # via jsonschema
 jsonschema==4.26.0        # via altair, jupyter-events, jupyterlab-server, nbformat
 jsonschema-specifications==2025.4.1  # via jsonschema
 jupyter-builder==1.2.3    # via jupyterlab
-jupyter-client==8.6.3     # via ipykernel, jupyter-server, nbclient
+jupyter-client==8.10.0     # via ipykernel, jupyter-server, nbclient
 jupyter-core==5.8.1       # via ipykernel, jupyter-builder, jupyter-client, jupyter-server, jupyterlab, nbclient, nbconvert, nbformat
 jupyter-events==0.12.0    # via jupyter-server
 jupyter-lsp==2.2.6        # via jupyterlab
