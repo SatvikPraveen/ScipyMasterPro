@@ -194,3 +194,7 @@ GNU General Public License v3.0. See [LICENSE](LICENSE).
 - [StatsmodelsMasterPro](https://github.com/SatvikPraveen/StatsmodelsMasterPro) — modelling and inference with statsmodels
 - [SeabornMasterPro](https://github.com/SatvikPraveen/SeabornMasterPro) — statistical plotting with Seaborn
 - [PlotlyVizPro](https://github.com/SatvikPraveen/PlotlyVizPro) — interactive dashboards with Plotly
+
+---
+
+If this was useful, a star helps others find it.
