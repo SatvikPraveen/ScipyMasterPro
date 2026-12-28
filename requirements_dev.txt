@@ -42,7 +42,7 @@ fonttools==4.69.1         # via matplotlib
 formulaic==1.2.2          # via statsmodels
 fqdn==1.6.0               # via jsonschema
 ghp-import==2.1.0         # via mkdocs
-griffelib==2.3.0          # via mkdocstrings-python
+griffelib==2.5.0          # via mkdocstrings-python
 h11==0.16.0               # via httpcore, uvicorn
 httpcore==1.0.9           # via httpx
 httpx==0.28.1             # via jupyterlab
